@@ -2,8 +2,6 @@
 
 Tools for extracting code review knowledge from GitHub PRs. Fetches a reviewer's comments and approved PRs, producing structured data that can be distilled into review guidelines.
 
-The included [Review.md](Review.md) is an example output: ~100 guidelines extracted from real LLVM/clang-tidy code reviews.
-
 ## Prerequisites
 
 - [GitHub CLI](https://cli.github.com/) (`gh`) installed and authenticated
@@ -38,4 +36,4 @@ python3 fetch_pr_comments.py -i prs.json -u <github-username> -r <owner/repo> -o
 
 ### 3. Distill into guidelines
 
-Feed `comments.json` to an LLM and ask it to extract recurring review patterns, grouped by category. See [Review.md](Review.md) for an example of what this produces.
+Feed `comments.json` to an LLM and ask it to extract recurring review patterns, grouped by category.
